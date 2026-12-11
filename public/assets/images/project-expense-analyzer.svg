@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="20" fill="#050A18"/>
+  <rect x="40" y="36" width="720" height="428" rx="14" fill="#0B1428" stroke="#1E3A8A"/>
+  <text x="72" y="82" fill="#E2E8F0" font-family="sans-serif" font-size="16" font-weight="700">Personal Expense Analyzer — Analytics Dashboard</text>
+  <!-- KPI Cards -->
+  <rect x="72" y="106" width="204" height="78" rx="10" fill="#101D38" stroke="#1E3A8A"/>
+  <rect x="298" y="106" width="204" height="78" rx="10" fill="#101D38" stroke="#1E3A8A"/>
+  <rect x="524" y="106" width="204" height="78" rx="10" fill="#101D38" stroke="#1E3A8A"/>
+  <text x="92" y="134" fill="#94A3B8" font-family="sans-serif" font-size="11">MONTHLY OVERVIEW</text>
+  <rect x="92" y="148" width="110" height="16" rx="5" fill="#3B82F6"/>
+  <text x="318" y="134" fill="#94A3B8" font-family="sans-serif" font-size="11">TOP CATEGORY</text>
+  <rect x="318" y="148" width="126" height="16" rx="5" fill="#38BDF8"/>
+  <text x="544" y="134" fill="#94A3B8" font-family="sans-serif" font-size="11">BUDGET TRACKER</text>
+  <rect x="544" y="148" width="96" height="16" rx="5" fill="#60A5FA"/>
+  <!-- Bar Chart Area -->
+  <rect x="72" y="206" width="430" height="226" rx="12" fill="#091122" stroke="#1E293B"/>
+  <rect x="112" y="296" width="38" height="106" rx="6" fill="#1D4ED8"/>
+  <rect x="172" y="254" width="38" height="148" rx="6" fill="#2563EB"/>
+  <rect x="232" y="276" width="38" height="126" rx="6" fill="#3B82F6"/>
+  <rect x="292" y="234" width="38" height="168" rx="6" fill="#38BDF8"/>
+  <rect x="352" y="286" width="38" height="116" rx="6" fill="#2563EB"/>
+  <rect x="412" y="264" width="38" height="138" rx="6" fill="#60A5FA"/>
+  <!-- Donut Summary -->
+  <rect x="524" y="206" width="204" height="226" rx="12" fill="#091122" stroke="#1E293B"/>
+  <circle cx="626" cy="306" r="54" stroke="#1E293B" stroke-width="18"/>
+  <circle cx="626" cy="306" r="54" stroke="#3B82F6" stroke-width="18" stroke-dasharray="190 150"/>
+  <circle cx="626" cy="306" r="54" stroke="#38BDF8" stroke-width="18" stroke-dasharray="80 260" stroke-dashoffset="-190"/>
+  <text x="626" y="408" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Category Breakdown</text>
+</svg>

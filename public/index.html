@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Sahal K | Full-Stack MERN Developer &amp; AI/Automation Student</title>
+  <meta name="description" content="Personal portfolio of Mohammed Sahal K, a BCA student specializing in Robotic Automation and Deep Learning AI at Srinivas University, Mangalore. Full-Stack / MERN Stack Web Developer interested in AI, ML, and Automation." />
+  <meta name="keywords" content="Mohammed Sahal K, Full-Stack Developer, MERN Stack Developer, BCA Robotic Automation, Deep Learning AI, Srinivas University Mangalore, Web Developer Portfolio" />
+  <meta name="author" content="Mohammed Sahal K" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohammed Sahal K — Full-Stack / MERN Developer &amp; AI Student" />
+  <meta property="og:description" content="Portfolio showcasing Full-Stack MERN development, Artificial Intelligence, Machine Learning, and Robotic Automation projects by Mohammed Sahal K." />
+  <meta property="og:image" content="/assets/images/profile-photo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mohammed Sahal K | Portfolio" />
+  <meta name="twitter:description" content="Full-Stack / MERN Stack Developer &amp; BCA (Robotic Automation &amp; Deep Learning AI) Student at Srinivas University, Mangalore." />
+
+  <link rel="icon" type="image/png" href="/assets/images/portfolio-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/sections.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mohammed Sahal K",
+      "jobTitle": "Full-Stack / MERN Stack Web Developer",
+      "description": "BCA student specializing in Robotic Automation and Deep Learning AI at Srinivas University, Mangalore.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Srinivas University, Mangalore"
+      },
+      "knowsAbout": [
+        "MERN Stack",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Robotic Process Automation"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-spinner"></div>
+      <span class="preloader-text">Loading Portfolio</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Mohammed Sahal K Home">
+        <span class="brand-mark"><img src="/assets/images/portfolio-icon.png" alt="Portfolio icon" /></span>
+        <span>Mohammed Sahal K</span>
+      </a>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark and light theme" title="Switch Theme">
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="reveal is-visible">
+          <div class="hero-badge-row">
+            <span class="badge">BCA — Robotic Automation &amp; Deep Learning AI</span>
+            <span class="badge">Srinivas University, Mangalore</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&apos;m <span class="gradient-text">Mohammed Sahal K</span>
+          </h1>
+
+          <p class="hero-typing-line" aria-live="polite">
+            <span id="typing-text">Full-Stack / MERN Stack Web Developer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-description">
+            A BCA student specializing in Robotic Automation and Deep Learning AI at Srinivas University, Mangalore. I build modern, scalable web applications with the MERN stack while exploring Artificial Intelligence, Machine Learning, and workflow automation.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="/api/resume/download" class="btn btn-secondary" download="Mohammed_Sahal_K_Resume.pdf">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="social-row" aria-label="Social Media Links">
+            <a href="https://github.com/sahalmohammed753-blip" target="_blank" rel="noopener noreferrer" class="social-pill" title="Mohammed Sahal K on GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/mohammed-sahal-948a3727b/" target="_blank" rel="noopener noreferrer" class="social-pill" title="Mohammed Sahal K on LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://www.instagram.com/sahallll.mhd?cnvx=MTJxZGE1dXhpenNlMA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill" title="Mohammed Sahal K on Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img src="/assets/images/profile-photo.jpg" alt="Mohammed Sahal K" width="480" height="480" />
+            <div class="profile-caption">
+              <span>Mangalore, India</span>
+              <span class="mono">MERN &bull; AI/ML &bull; RPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging Full-Stack Engineering with <span class="gradient-text">AI &amp; Automation</span></h2>
+          <p class="section-subtitle">
+            Combining web architecture, deep learning curiosity, and process automation to build practical, high-impact software.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-story reveal">
+            <p>
+              I am <strong>Mohammed Sahal K</strong>, currently pursuing a Bachelor of Computer Applications (BCA) specializing in <strong>Robotic Automation and Deep Learning AI</strong> at <strong>Srinivas University, Mangalore</strong>.
+            </p>
+            <p>
+              Alongside my academic focus on intelligent systems and automation workflows, I actively build full-stack web applications using the <strong>MERN Stack</strong> (MongoDB, Express.js, JavaScript, Node.js) and clean frontend foundations with HTML and CSS.
+            </p>
+            <p>
+              My goal is to design reliable, user-focused software products where clean backend engineering, intuitive interfaces, and intelligent AI/automation capabilities work seamlessly together.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <article class="card highlight-item reveal">
+              <h3>Career Goals</h3>
+              <p>Grow as a Full-Stack / MERN Stack Developer while integrating Artificial Intelligence, Computer Vision, and Robotic Process Automation into real-world applications.</p>
+            </article>
+            <article class="card highlight-item reveal">
+              <h3>Core Interests</h3>
+              <p>Full-Stack Web Engineering, RESTful API Design, Deep Learning &amp; CNNs, Computer Vision with OpenCV, and Workflow Automation using UiPath &amp; Power Automate.</p>
+            </article>
+            <article class="card highlight-item reveal">
+              <h3>Key Strengths</h3>
+              <p>Structured problem-solving, clean modular coding habits, continuous self-learning, and bridging backend logic with responsive user experiences.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">
+            Organized across full-stack web development, databases, core programming, AI/ML frameworks, robotic automation, and developer tooling.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education &amp; <span class="gradient-text">Coursework</span></h2>
+          <p class="section-subtitle">
+            Academic specialization combining computer applications with Robotic Automation and Deep Learning AI.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-card reveal">
+            <div class="timeline-meta">
+              <span class="badge">Bachelor of Computer Applications (BCA)</span>
+              <span class="badge">2024 – 2027</span>
+              <span class="badge">CGPA: 9.12</span>
+              <span class="badge">6th Semester</span>
+            </div>
+            <h3>BCA in Robotic Automation and Deep Learning AI</h3>
+            <p class="timeline-org">Srinivas University ICIS, Pandeshwar, Mangalore</p>
+            <ul class="bullet-list">
+              <li>Specialization focused on Robotic Process Automation (RPA), Artificial Intelligence, and Deep Learning foundations.</li>
+              <li>Academic Status: Currently in 6th Semester &bull; Expected Graduation Year: 2027.</li>
+              <li>Relevant Coursework: Data Structures &amp; Algorithms, Web Development Technologies, Database Management Systems (DBMS), Python Programming, Object-Oriented Programming (Java &amp; C++), Machine Learning &amp; Deep Learning, Computer Vision, and Robotic Process Automation.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Internship Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Professional Journey</span>
+          <h2 class="section-title">Experience &amp; <span class="gradient-text">Internships</span></h2>
+          <p class="section-subtitle">
+            Current 6th-semester internship track and hands-on development focus.
+          </p>
+        </div>
+
+        <div id="experience-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Filter by category, inspect quick previews, or open each project&apos;s dedicated detail view.
+          </p>
+        </div>
+
+        <div id="project-filters" class="filter-bar reveal" role="tablist" aria-label="Project category filters">
+          <button type="button" class="filter-btn is-active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack &amp; Web</button>
+          <button type="button" class="filter-btn" data-filter="ai-ml">AI &amp; Deep Learning</button>
+          <button type="button" class="filter-btn" data-filter="tools">Analytics &amp; Tools</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Certifications <span class="gradient-text">&amp; Courses</span></h2>
+          <p class="section-subtitle">
+            Earned certifications across Python programming, C/C++, data analysis, business process management, and Azure AI.
+          </p>
+        </div>
+
+        <div id="certifications-grid" class="cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Achievements Section (auto-hidden when empty) -->
+    <section id="achievements" class="section" hidden>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Milestones</span>
+          <h2 class="section-title">Achievements &amp; <span class="gradient-text">Activities</span></h2>
+        </div>
+
+        <div id="achievements-grid" class="cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Offer</span>
+          <h2 class="section-title">Services &amp; <span class="gradient-text">Capabilities</span></h2>
+          <p class="section-subtitle">
+            End-to-end web development, API &amp; database engineering, automation workflows, and foundational AI/ML integrations.
+          </p>
+        </div>
+
+        <div id="services-grid" class="cards-grid-4"></div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Curriculum Vitae</span>
+          <h2 class="section-title">Resume <span class="gradient-text">Preview</span></h2>
+          <p class="section-subtitle">
+            Preview the structured resume summary below or download the complete PDF copy.
+          </p>
+        </div>
+
+        <div class="resume-preview-card reveal">
+          <div class="resume-preview-top">
+            <div>
+              <h3>Mohammed Sahal K</h3>
+              <p class="section-subtitle">Full-Stack / MERN Stack Developer &bull; BCA (Robotic Automation &amp; Deep Learning AI)</p>
+            </div>
+            <div class="hero-cta-group" style="margin-bottom: 0;">
+              <a href="/api/resume/download" class="btn btn-primary btn-sm" download="Mohammed_Sahal_K_Resume.pdf">Download PDF</a>
+              <button id="print-resume-btn" type="button" class="btn btn-secondary btn-sm">Print View</button>
+            </div>
+          </div>
+
+          <div class="resume-columns">
+            <div class="resume-block">
+              <h4>Education</h4>
+              <p><strong>BCA — Robotic Automation &amp; Deep Learning AI</strong></p>
+              <p>Srinivas University ICIS, Pandeshwar, Mangalore</p>
+              <p>2024 – 2027 &bull; 6th Semester &bull; CGPA: 9.12</p>
+            </div>
+
+            <div class="resume-block">
+              <h4>Core Stack</h4>
+              <p>HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Mongoose, Firebase, SQL, MySQL, REST APIs, JWT Auth</p>
+            </div>
+
+            <div class="resume-block">
+              <h4>AI / ML &amp; Automation</h4>
+              <p>Python, TensorFlow, Keras, OpenCV, NumPy, Pandas, CNN, Object Detection, UiPath RPA, Power Automate</p>
+            </div>
+
+            <div class="resume-block">
+              <h4>Featured Projects</h4>
+              <ul>
+                <li>StudyHub / NoteLib &bull; Personal Portfolio Website</li>
+                <li>AI Object Detection System &bull; Image Classification Projects</li>
+                <li>Personal Expense Analyzer &bull; E-commerce Website</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Have a project idea, internship opportunity, or collaboration in mind? Send a message directly using the form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-list">
+            <article class="card reveal">
+              <h3>Direct Email</h3>
+              <p class="section-subtitle">Reach out anytime via email:</p>
+              <p class="mono" style="margin-top: 0.4rem; color: var(--accent-secondary);">
+                <a href="mailto:sahalmohammed753@gmail.com">sahalmohammed753@gmail.com</a>
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <h3>Location</h3>
+              <p class="section-subtitle">Mangalore, Karnataka, India</p>
+              <p class="section-subtitle">Srinivas University ICIS, Pandeshwar, Mangalore</p>
+            </article>
+
+            <article class="card reveal">
+              <h3>Social Profiles</h3>
+              <div class="social-row" style="margin-top: 0.65rem;">
+                <a href="https://github.com/sahalmohammed753-blip" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+                <a href="https://www.linkedin.com/in/mohammed-sahal-948a3727b/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+                <a href="https://www.instagram.com/sahallll.mhd?cnvx=MTJxZGE1dXhpenNlMA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+              </div>
+            </article>
+          </div>
+
+          <form id="contact-form" class="card contact-form reveal" novalidate>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" class="form-input" placeholder="Enter your name" required minlength="2" maxlength="100" />
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email Address</label>
+                <input id="contact-email" name="email" type="email" class="form-input" placeholder="you@example.com" required maxlength="160" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" class="form-input" placeholder="Project inquiry, internship, or collaboration" required minlength="3" maxlength="180" />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" class="form-input" placeholder="Write your message here..." required minlength="10" maxlength="3000"></textarea>
+            </div>
+
+            <div id="contact-status" class="form-status" role="status" aria-live="polite"></div>
+
+            <button id="contact-submit" type="submit" class="btn btn-primary">
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Quick-Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button id="modal-close-btn" type="button" class="icon-btn modal-close" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div id="modal-project-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="analytics-strip">
+        <span class="mono" style="font-size: 0.85rem; color: var(--text-secondary);">Visitor Analytics (First-Party)</span>
+        <div class="analytics-metrics">
+          <span class="analytics-metric">Total Views: <strong id="stat-total-visits">--</strong></span>
+          <span class="analytics-metric">Unique Visitors: <strong id="stat-unique-visitors">--</strong></span>
+          <span class="analytics-metric">Today: <strong id="stat-today-visits">--</strong></span>
+          <span class="analytics-metric">Resume Downloads: <strong id="stat-resume-downloads">--</strong></span>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-logo" style="margin-bottom: 0.85rem;">
+            <span class="brand-mark"><img src="/assets/images/portfolio-icon.png" alt="Portfolio icon" /></span>
+            <span>Mohammed Sahal K</span>
+          </a>
+          <p class="section-subtitle" style="font-size: 0.92rem;">
+            Full-Stack / MERN Stack Developer &amp; BCA Student specializing in Robotic Automation and Deep Learning AI at Srinivas University, Mangalore.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 0.75rem;">Quick Navigation</h4>
+          <div class="footer-links">
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 0.75rem;">Connect</h4>
+          <div class="footer-links">
+            <a href="https://github.com/sahalmohammed753-blip" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/mohammed-sahal-948a3727b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/sahallll.mhd?cnvx=MTJxZGE1dXhpenNlMA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="mailto:sahalmohammed753@gmail.com">sahalmohammed753@gmail.com</a>
+            <a href="/api/resume/download" download="Mohammed_Sahal_K_Resume.pdf">Download Resume PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Mohammed Sahal K. All rights reserved.</p>
+        <a href="#home" class="btn btn-ghost btn-sm">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="/js/animations.js"></script>
+  <script src="/js/projects.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/contact.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

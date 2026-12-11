@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="20" fill="#050A18"/>
+  <rect x="40" y="36" width="720" height="428" rx="14" fill="#0B1326" stroke="#1E3A8A"/>
+  <rect x="40" y="36" width="720" height="44" rx="14" fill="#101B36"/>
+  <circle cx="68" cy="58" r="6" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="88" cy="58" r="6" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="108" cy="58" r="6" fill="#10B981" fill-opacity="0.8"/>
+  <text x="400" y="62" text-anchor="middle" fill="#93C5FD" font-family="monospace" font-size="11">Mohammed Sahal K — Portfolio Architecture</text>
+  <!-- Hero mockup -->
+  <rect x="68" y="106" width="130" height="22" rx="11" fill="#1D4ED8" fill-opacity="0.25" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <text x="133" y="121" text-anchor="middle" fill="#93C5FD" font-family="sans-serif" font-size="10" font-weight="600">MERN &amp; AI/ML</text>
+  <rect x="68" y="144" width="330" height="26" rx="6" fill="#E2E8F0"/>
+  <rect x="68" y="182" width="260" height="16" rx="5" fill="#60A5FA" fill-opacity="0.7"/>
+  <rect x="68" y="212" width="310" height="10" rx="5" fill="#334155"/>
+  <rect x="68" y="230" width="280" height="10" rx="5" fill="#334155"/>
+  <rect x="68" y="258" width="124" height="34" rx="8" fill="#2563EB"/>
+  <rect x="206" y="258" width="124" height="34" rx="8" fill="#0F172A" stroke="#3B82F6"/>
+  <!-- Right card -->
+  <rect x="450" y="106" width="280" height="186" rx="14" fill="#0F1B36" stroke="#2563EB" stroke-opacity="0.5"/>
+  <circle cx="590" cy="180" r="48" fill="#1E3A8A" stroke="#60A5FA" stroke-width="2"/>
+  <text x="590" y="186" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="22" font-weight="700">MSK</text>
+  <rect x="510" y="248" width="160" height="12" rx="6" fill="#1E293B"/>
+  <!-- Bottom skill chips -->
+  <rect x="68" y="324" width="206" height="110" rx="12" fill="#0F1B36" stroke="#1E3A8A"/>
+  <rect x="296" y="324" width="206" height="110" rx="12" fill="#0F1B36" stroke="#1E3A8A"/>
+  <rect x="524" y="324" width="206" height="110" rx="12" fill="#0F1B36" stroke="#1E3A8A"/>
+  <text x="171" y="384" text-anchor="middle" fill="#93C5FD" font-family="sans-serif" font-size="13" font-weight="600">Full-Stack Web</text>
+  <text x="399" y="384" text-anchor="middle" fill="#93C5FD" font-family="sans-serif" font-size="13" font-weight="600">Deep Learning AI</text>
+  <text x="627" y="384" text-anchor="middle" fill="#93C5FD" font-family="sans-serif" font-size="13" font-weight="600">Robotic Automation</text>
+</svg>

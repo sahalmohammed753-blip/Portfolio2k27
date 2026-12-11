@@ -1,0 +1,26 @@
+{
+  "name": "mohammed-sahal-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Mohammed Sahal K — Full-Stack / MERN Developer & BCA (Robotic Automation & Deep Learning AI) Student",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "mern-stack",
+    "full-stack",
+    "ai-ml",
+    "automation",
+    "mohammed-sahal-k"
+  ],
+  "author": "Mohammed Sahal K",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.9.5"
+  }
+}

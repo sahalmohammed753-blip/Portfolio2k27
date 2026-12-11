@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B152C"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="140" y1="120" x2="340" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="36" fill="url(#bg)"/>
+  <rect width="480" height="480" rx="36" fill="url(#glow)"/>
+  <g opacity="0.16" stroke="#60A5FA" stroke-width="1">
+    <line x1="0" y1="96" x2="480" y2="96"/>
+    <line x1="0" y1="192" x2="480" y2="192"/>
+    <line x1="0" y1="288" x2="480" y2="288"/>
+    <line x1="0" y1="384" x2="480" y2="384"/>
+    <line x1="96" y1="0" x2="96" y2="480"/>
+    <line x1="192" y1="0" x2="192" y2="480"/>
+    <line x1="288" y1="0" x2="288" y2="480"/>
+    <line x1="384" y1="0" x2="384" y2="480"/>
+  </g>
+  <circle cx="240" cy="216" r="126" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="240" cy="216" r="102" fill="#0F1C3A" stroke="url(#accent)" stroke-width="2.5"/>
+  <!-- Minimal stylized developer silhouette -->
+  <circle cx="240" cy="186" r="36" fill="#1E3A8A" stroke="#60A5FA" stroke-width="2.5"/>
+  <path d="M174 282C182 246 208 232 240 232C272 232 298 246 306 282" fill="#1E3A8A" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Code brackets & badge -->
+  <rect x="116" y="348" width="248" height="62" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <text x="240" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">MOHAMMED SAHAL K</text>
+  <text x="240" y="397" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono, monospace" font-size="12">PROFILE IMAGE PLACEHOLDER</text>
+</svg>
